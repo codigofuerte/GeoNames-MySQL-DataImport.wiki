@@ -37,5 +37,5 @@ The parameters included are:
 
 The original philosophy of the project has not been changed in this new version. So, two operation modes are provided. These are:
 
-- [Downloading Geonames data sets](https://github.com/codigofuerte/GeoNames-MySQL-DataImport/wiki/Downloading-the-Geonames-data-dumps)
+- [Downloading Geonames data sets](https://github.com/codigofuerte/GeoNames-MySQL-DataImport/wiki/Downloading-the-Geonames-data-sets)
 - Importing the data into a MySQL database
